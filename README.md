@@ -9,7 +9,7 @@ Gosto de desenvolver projetos próprios, experimentar tecnologias e entender com
 - Desenvolvendo aplicações web e desktop
 - 🔧 Explorando eletrônica, ESP32 e sistemas embarcados
 - 🐧 Estudando Linux, C++ e segurança
-- Criador de projetos como EVRYLUX, VERSIN e BRASIVO
+- Criador de projetos como EVRYLUX, VERSIN e HURTIP
 
 ---
 
