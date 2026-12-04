@@ -28,6 +28,16 @@ Gosto de desenvolver projetos próprios, experimentar tecnologias e entender com
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
 
 
+### Apoie meu trabalho
+
+Se você gosta dos meus projetos e quer apoiar o desenvolvimento
+de software de código aberto, considere se tornar um patrocinador.
+
+<p align="center">
+  <a href="https://github.com/sponsors/joao01020">
+    <img src="https://img.shields.io/badge/GitHub%20Sponsors-2EA44F?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors">
+  </a>
+</p>
 
 ### Mais informações
 
